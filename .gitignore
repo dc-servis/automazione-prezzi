@@ -1,0 +1,13 @@
+# Sensitive credentials
+connection.txt
+
+# Generated reports
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
